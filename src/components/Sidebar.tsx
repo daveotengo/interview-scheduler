@@ -1,4 +1,4 @@
-import { Clock, User } from 'lucide-react'
+import { Clock } from 'lucide-react'
 import type { Candidate, Engineer, Duration } from '@/types'
 import { DURATIONS, DURATION_LABELS } from '@/constants'
 import clsx from 'clsx'

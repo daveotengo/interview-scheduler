@@ -2,7 +2,6 @@ import { X, Calendar, Clock, User, Users } from 'lucide-react'
 import type { PendingSlot, Candidate, Duration } from '@/types'
 import { DAYS_FULL, DURATION_LABELS } from '@/constants'
 import { formatTimeRange } from '@/utils/availability'
-import clsx from 'clsx'
 
 interface ScheduleModalProps {
   pendingSlot: PendingSlot
